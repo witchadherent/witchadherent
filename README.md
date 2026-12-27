@@ -3,6 +3,8 @@
 <p align="center"
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=httfmdo0eqnpadh0kh4eijxrb&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=2d9f6e)](https://spotify-github-profile.kittinanx.com/api/view?uid=httfmdo0eqnpadh0kh4eijxrb&redirect=true)
+
+<p align="center"
   
 [atabook](https://witchadherent.atabook.org) ✧ profic dni! 
 
